@@ -8,3 +8,7 @@ The AutoDQM GUI is currently hosted on a VM at CERN, which can be accessed in a 
 3. Navigate to http://autodqm.cern.ch from the browser you set up.
 
 ## Offline
+The `./run-offline.py` script can retrieve run data files and process them without needing a web server. Run `./run-offline.py --help` for all the options.
+
+1. Supply certificate files to the environment variables below. Alternatively, the default uses the files produced when running voms-proxy-init, so that may work instead.
+2. Use `./run-offline.py` to process data with AutoDQM
