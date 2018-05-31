@@ -1,10 +1,14 @@
 ## Online
 The AutoDQM GUI is currently hosted on a VM at CERN, which can be accessed in a few simple steps:
 
-1. Setup your browser's SOCKS Proxy settings
+1. Setup your browser's SOCKS Proxy settings ([Firefox](https://github.com/jkguiang/AutoDQM/wiki/Using-AutoDQM:-Firefox), [Chrome](), [Edge]())
+2. `ssh` into the VM from your terminal
 
-   **Firefox**
-   1. Open Firefox, click on the "Settings" gear wheel and select "Preferences"
-   2. 
+   `>> ssh <username>@lxplus.cern.ch -ND 1080`
+3. Navigate to http://autodqm.cern.ch from the browser you set up.
 
 ## Offline
+The `./run-offline.py` script can retrieve run data files and process them without needing a web server. Run `./run-offline.py --help` for all the options.
+
+1. Supply certificate files to the environment variables below. Alternatively, the default uses the files produced when running voms-proxy-init, so that may work instead.
+2. Use `./run-offline.py` to process data with AutoDQM
