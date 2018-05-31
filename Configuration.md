@@ -26,7 +26,7 @@ If AutoDQM is not already configured for your subsystem, you can easily push con
 42        "path":"Digis/hWirenGroupsTotal"
 43      },
 ```
-`"CSC"`: Each entry in the JSON is indexed by the acronym of the subsystem: in this case, `"CSC"`. Each subsystem is, itself, another python dictionary.
+`"CSC"`: Each entry in the JSON is indexed by the acronym of the subsystem: in this case, "CSC". Each subsystem is, itself, another python dictionary.
 
 `"main_gdir"`: The path to the DQM histograms for any subsystem included in the DQM `.root` files. Generally, each run has a different run number in its directory path, so we put a pythonic `"{0}"` in its place so that the path string may be used dynamically in the processing script.
 
