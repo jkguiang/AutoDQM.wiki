@@ -4,3 +4,5 @@ AutoDQM is a statistical tool for Data Quality Management (DQM) at the Large Had
 ###
 
 #### Example Output:
+[[images/home/example_output.png]]
+Here, Run 301531 was taken as the 'data' run with Run 300811 as the reference. AutoDQM outputted a more readable graph with clear indications that there's a dead cell.
