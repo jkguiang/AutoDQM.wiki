@@ -5,7 +5,6 @@ The AutoDQM GUI is currently hosted on a VM at CERN, which can be accessed in a 
 
    **Firefox**
    1. Open Firefox, click on the "Settings" gear wheel and select "Preferences"
- 
    2. 
 
 ## Offline
