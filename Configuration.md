@@ -14,6 +14,13 @@ If AutoDQM is not already configured for your subsystem, you can easily push con
 
 ...
 
+25      {
+26        "ks_cut":0.0,
+27        "path":"recHits/hRHGlobal*"
+28      },
+
+...
+
 40      {
 41        "always_draw":true,
 42        "path":"Digis/hWirenGroupsTotal"
@@ -25,5 +32,6 @@ If AutoDQM is not already configured for your subsystem, you can easily push con
 
 `"hists"`: This is a list of python dictionaries which each contain the path to specific histograms for AutoDQM to process as well as several tuning parameters.
 
+   - `"path"`: This specifies the path to the histogram. If there are many histograms of the same type, you may use an asterisk to tell AutoDQM to find all histograms of a matching path (see line 27 above) 
    - `"ks_cut"`: This is the cut for the Kolmogorov-Smirnov Test that is run on 1D histograms.
    - `"norm_type"`: Currently AutoDQM only normalizes histograms by two schemes: row-by-row or as a whole. If you would like AutoDQM to normalize this histogram row-by-row, you would include this option, pointing to `"row"`. Otherwise, you do not need to include this parameter.
