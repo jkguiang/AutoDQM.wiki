@@ -1,8 +1,11 @@
 ## AutoDQM
-AutoDQM is a statistical tool for Data Quality Management (DQM) at the Large Hadron Particle Collider. Before AutoDQM, DQM shifters were tasked with looking at hundreds of DQM histograms, looking for hard-to-spot issues in data collection. AutoDQM runs long established statistical tests on these graphs and outputs outliers on a simple, but effective, GUI that expedites the shifters' task.
+AutoDQM is a statistical tool for Data Quality Management (DQM) at the Large Hadron Particle Collider.
 
-###
+## Motivation
+[[images/home/the_problem.png]]
+Before AutoDQM, DQM shifters were tasked with looking at hundreds of DQM histograms, looking for hard-to-spot issues in data collection. AutoDQM runs long established statistical tests using ROOT on these graphs and outputs outliers on a simple, but effective, GUI that expedites the shifters' task.
 
-#### Example Output:
+
+## Example Output:
 [[images/home/example_output.png]]
 Here, Run 301531 was taken as the 'data' run with Run 300811 as the reference. AutoDQM outputted a more readable graph with clear indications that there's a dead cell.
