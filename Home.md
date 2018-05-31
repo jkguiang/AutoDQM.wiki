@@ -8,4 +8,4 @@ Before AutoDQM, DQM shifters were tasked with looking at hundreds of DQM histogr
 
 ## Example Output:
 [[images/home/example_output.png]]
-Here, Run 301531 was taken as the 'data' run with Run 300811 as the reference. AutoDQM outputted a more readable graph with clear indications that there's a dead cell.
+Here, Run 301531 was taken as the 'data' run with Run 300811 as the reference. AutoDQM outputted a more readable graph with clear indications that there are some dead cells.
