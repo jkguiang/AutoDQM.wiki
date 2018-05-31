@@ -1,5 +1,7 @@
 ## AutoDQM
 AutoDQM is a statistical tool for Data Quality Management (DQM) at the Large Hadron Particle Collider.
+1. [Motivation](https://github.com/jkguiang/AutoDQM/wiki#motivation)
+2. [Example Output](https://github.com/jkguiang/AutoDQM/wiki#example-output)
 
 ## Motivation
 [[images/home/D_plus_R_equals.png]]
