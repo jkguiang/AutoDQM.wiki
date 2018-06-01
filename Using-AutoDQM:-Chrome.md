@@ -18,6 +18,6 @@
 `--proxy-server="socks5://localhost:1080" --host-resolver-rules="MAP * ~NOTFOUND , EXCLUDE localhost"`.
 The full "Target" text should look like this:
 ```
-<path_to_chrome>\chrome.exe--proxy-server="socks5://localhost:1080" --host-resolver-rules="MAP * ~NOTFOUND , EXCLUDE localhost"
+"<path_to_chrome>\chrome.exe" --proxy-server="socks5://localhost:1080" --host-resolver-rules="MAP * ~NOTFOUND , EXCLUDE localhost"
 ```
 [[images/using_autodqm/windows_socks_4.png]]
