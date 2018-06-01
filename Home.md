@@ -12,8 +12,10 @@ Before AutoDQM, DQM shifters were tasked with looking at hundreds of DQM histogr
 AutoDQM uses a variety of long-established statistical tests to determine how similar a "data" run is to a reference run selected by the DQM shifter.
 ### Bin-by-Bin Pull Values
 [[images/home/pull_values.png]]
-For 2D histograms AutoDQM produces a duplicate of the original graph with each bin value replaced by the pull value calculated between that bin in the reference and data histograms.
+For 2D histograms AutoDQM goes bin-by-bin through both the data and reference histograms, then plots the difference between each corresponding bin onto a new, identical histogram, taking proper Poisson errors into account.
 ### Kolmogorov-Smirnov Test
+[[images/home/ks_test.png]]
+The Kolmogorov-Smirnov test compares the distance between points on a sample distribution and some reference distribution and qualifies how close or far they are. It is too complex to discuss here, but [Wikipedia](https://en.wikipedia.org/wiki/Kolmogorov%E2%80%93Smirnov_test) has a good article on it. 
 
 ## Example Output:
 [[images/home/example_output.png]]
