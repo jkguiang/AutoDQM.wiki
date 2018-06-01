@@ -10,3 +10,5 @@
 >>> google-chrome --proxy-server="socks5://localhost:1080" --host-resolver-rules="MAP * ~NOTFOUND , EXCLUDE localhost"
 ```
 ###### Windows
+1. If you don't already have a shortcut to Chrome on your desktop, navigate to `chrome.exe` wherever Chrome is located in your computer (likely location: `C:\Program Files (x86)\Google\Chrome\Application`). Then, right click on the executable and create a shortcut.
+2. 
