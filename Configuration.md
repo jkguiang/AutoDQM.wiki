@@ -41,4 +41,4 @@ If AutoDQM is not already configured for your subsystem, you can easily push con
    - `"always_draw"`: Include this parameter pointing to the boolean value `true` to tell AutoDQM to _always_ draw this histogram.
 
 ## Adding Your Subsystem
-To add your subsystem, simply clone the latest release, make the necessary additions to `configs.json`, then make a pull request. We will then look over the changes you've submitted and approve them.
+To add your subsystem, simply clone the latest release, make the necessary additions to `configs.json`, then make a pull request.
