@@ -14,7 +14,7 @@
 [[images/using_autodqm/windows_socks_2.png]]
 2. Locate the shortcut you just created, then right click on the icon and select "Properties."
 [[images/using_autodqm/windows_socks_3.png]]
-3. The menu should start in the "General" tab. Add the following command into the "Target" text box after the default text:
+3. The menu should start in the "Shortcut" tab. Add the following command into the "Target" text box after the default text:
 `--proxy-server="socks5://localhost:1080" --host-resolver-rules="MAP * ~NOTFOUND , EXCLUDE localhost"`.
 The full "Target" text should look like this:
 ```
