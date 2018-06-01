@@ -10,8 +10,10 @@ Before AutoDQM, DQM shifters were tasked with looking at hundreds of DQM histogr
 
 ## The Statistical Arsenal
 AutoDQM uses a variety of long-established statistical tests to determine how similar a "data" run is to a reference run selected by the DQM shifter.
-### Pull Values
-### Kolmogorov-Smirnov
+### Bin-by-Bin Pull Values
+[[images/home/pull_values.png]]
+For 2D histograms AutoDQM produces a duplicate of the original graph with each bin value replaced by the pull value calculated between that bin in the reference and data histograms.
+### Kolmogorov-Smirnov Test
 
 ## Example Output:
 [[images/home/example_output.png]]
