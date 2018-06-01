@@ -1,0 +1,2 @@
+## Join the team!
+Interested in joining the AutoDQM team? Just shoot me an email (contact information below). If you're anxious to get started, just clone the latest release and follow the instructions in the [README](https://github.com/jkguiang/AutoDQM/blob/release-v2.0.0/README.md)(http://github.com/jkguiang/AutoDQM/) to get a working development environment. Note: you will need Docker on whatever machine or server you clone AutoDQM to in order to run the web browser outside of the dedicated CERN VM.
