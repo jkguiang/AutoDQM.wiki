@@ -2,7 +2,7 @@
 If AutoDQM is not already configured for your subsystem, you can easily push configurations for it. AutoDQM has a conveniently named `configs.json` whose current state can be found [here](https://github.com/jkguiang/AutoDQM/blob/release-v2.0.0/configs.json), where each entry in this JSON contains the appropriate instructions for AutoDQM's processing algorithms. Let's break it down:
 
 #### Example entry:
-```
+```python
 1 "CSC": {
 2     "main_gdir":"DQMData/Run {0}/CSC/Run summary/CSCOfflineMonitor/",
 3     "hists":[
