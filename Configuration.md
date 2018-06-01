@@ -1,4 +1,4 @@
-## Adding Your Subsystem
+## The JSON
 If AutoDQM is not already configured for your subsystem, you can easily push configurations for it. AutoDQM has a conveniently named `configs.json` whose current state can be found [here](https://github.com/jkguiang/AutoDQM/blob/release-v2.0.0/configs.json), where each entry in the JSON contains the appropriate instructions for AutoDQM's processing algorithms. Let's break it down:
 
 #### Example entry:
@@ -36,3 +36,6 @@ If AutoDQM is not already configured for your subsystem, you can easily push con
    - `"ks_cut"`: This is the cut for the Kolmogorov-Smirnov Test that is run on 1D histograms.
    - `"norm_type"`: Currently AutoDQM only normalizes histograms by two schemes: row-by-row or as a whole. If you would like AutoDQM to normalize this histogram row-by-row, you would include this option, pointing to `"row"`. Otherwise, you do not need to include this parameter.
    - `"always_draw"`: Include this parameter pointing to the boolean value `true` to tell AutoDQM to _always_ draw this histogram.
+
+## Adding Your Subsystem
+To add your subsystem, simply clone the latest release, make the necessary additions to `configs.json`, then make a pull request. We will then look over the changes you've submitted and approve them.
