@@ -1,8 +1,8 @@
 ## Online
-The AutoDQM GUI is currently hosted on a VM at CERN, which can be accessed in a few simple steps:
+The AutoDQM GUI is currently hosted on a VM at CERN, which can be accessed in a few simple steps. If you're on the CERN network simply navigate to http://autodqm.cern.ch, otherwise you need to set up a proxy into the CERN network:
 
 1. Setup your browser's SOCKS Proxy settings ([Firefox](https://github.com/jkguiang/AutoDQM/wiki/Using-AutoDQM:-Firefox) (recommended), [Chrome](https://github.com/jkguiang/AutoDQM/wiki/Using-AutoDQM:-Chrome))
-2. `ssh` into the VM from your terminal
+2. `ssh` into CERN from your terminal
 
    `>> ssh <username>@lxplus.cern.ch -ND 1080`
 3. Navigate to http://autodqm.cern.ch from the browser you set up.
