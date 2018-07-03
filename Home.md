@@ -23,4 +23,4 @@ The Kolmogorov-Smirnov test compares the distance between points on a sample dis
 
 ## Example Output:
 [[images/home/example_output.png]]
-Here, Run 301531 was taken as the 'data' run with Run 300811 as the reference. AutoDQM outputted a more readable graph with clear indications that there are some dead cells.
+Here, Run 301531 was taken as the 'data' run with Run 300811 as the reference. AutoDQM outputted more readable graphs with clear indications that there are some dead cells.
