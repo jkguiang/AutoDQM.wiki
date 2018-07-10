@@ -1,6 +1,6 @@
 1. [Home](https://github.com/jkguiang/AutoDQM/wiki/Home)
 2. [Using AutoDQM](https://github.com/jkguiang/AutoDQM/wiki/Using-AutoDQM)
-    - [SOCKS Proxy: Firefox](https://github.com/jkguiang/AutoDQM/wiki/SOCKS-Proxy:-Firefox)
-    - [SOCKS Proxy: Chrome](https://github.com/jkguiang/AutoDQM/wiki/SOCKS-Proxy:-Chrome)
+    - [Firefox](https://github.com/jkguiang/AutoDQM/wiki/SOCKS-Proxy:-Firefox)
+    - [Chrome](https://github.com/jkguiang/AutoDQM/wiki/SOCKS-Proxy:-Chrome)
 3. [Configuration](https://github.com/jkguiang/AutoDQM/wiki/Configuration)
 4. [Development](https://github.com/jkguiang/AutoDQM/wiki/Development)
