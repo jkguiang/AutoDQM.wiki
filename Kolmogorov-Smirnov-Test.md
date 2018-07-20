@@ -3,3 +3,6 @@ The Kolmogorov-Smirnov (KS) is a comparator plugin used for comparing 1D histogr
 ## Options
 * **ks_cut** -- default 0.09: If the KS statistic is greater than this value, the plot is marked as anomalous
 * **min_entries** -- default 100,000: The data histogram must have `entries >= min_entries` to be displayed as anomalous. This is meant to reduce false-positives in low-statistics runs
+
+## Source
+Under `plugins`: [ks.py](https://github.com/jkguiang/AutoDQM/blob/release-v2.1.0/plugins/ks.py)
