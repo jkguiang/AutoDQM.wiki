@@ -1,9 +1,9 @@
-## Contents
-1. [The JSON](https://github.com/jkguiang/AutoDQM/wiki/Configuration#the-json)
+AutoDQM is an open source project. As such, we are constantly ensuring that AutoDQM is configurable for all subsystems that are interested in using it. With Release v2.1.0, it is now possible to add algorithms to AutoDQM's processing step, making it easy for anyone interested in improving the tool to contribute.
+1. [The Configuration JSON](https://github.com/jkguiang/AutoDQM/wiki/Configuration#the-configuration-json)
 2. [Adding Your Subsystem](https://github.com/jkguiang/AutoDQM/wiki/Configuration#adding-your-subsystem)
 3. [Adding an Algorithm](https://github.com/jkguiang/AutoDQM/wiki/Configuration#adding-an-algorithm)
 
-## The JSON
+## The Configuration JSON
 If AutoDQM is not already configured for your subsystem, you can easily push configurations for it. AutoDQM has a conveniently named `configs.json` whose current state can be found [here](https://github.com/jkguiang/AutoDQM/blob/release-v2.0.0/configs.json), where each entry in the JSON contains the appropriate instructions for AutoDQM's processing algorithms. Let's break it down:
 
 #### Example entry:
