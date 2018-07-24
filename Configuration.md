@@ -1,5 +1,7 @@
+## Contents
 1. [The JSON](https://github.com/jkguiang/AutoDQM/wiki/Configuration#the-json)
 2. [Adding Your Subsystem](https://github.com/jkguiang/AutoDQM/wiki/Configuration#adding-your-subsystem)
+3. [Adding an Algorithm](https://github.com/jkguiang/AutoDQM/wiki/Configuration#adding-an-algorithm)
 
 ## The JSON
 If AutoDQM is not already configured for your subsystem, you can easily push configurations for it. AutoDQM has a conveniently named `configs.json` whose current state can be found [here](https://github.com/jkguiang/AutoDQM/blob/release-v2.0.0/configs.json), where each entry in the JSON contains the appropriate instructions for AutoDQM's processing algorithms. Let's break it down:
@@ -42,3 +44,42 @@ If AutoDQM is not already configured for your subsystem, you can easily push con
 
 ## Adding Your Subsystem
 To add your subsystem, simply clone the latest release, make the necessary additions to `configs.json`, then make a pull request.
+
+## Adding an Algorithm
+To add an algorithm to AutoDQM's processing step, first contact us at autodqm@gmail.com so that we may collaborate on designing an appropriate addition. Assuming that the decision has been made to add your algorithm, you must first ensure that it is properly formatted:
+#### The Comparator Object
+```python
+def comparators():
+    return {
+        'new_algo': new_algo
+    }
+```
+This object associates a string to the algorithm function you've written. This allows AutoDQM to find and use your algorithm.
+
+#### Algorithm Arguments and the Histpair object
+```python
+def new_algo(histpair,
+             new_cut=500, min_entries=100000, new_option='new_opt',
+             **kwargs):
+```
+Every algorithm that AutoDQM uses must handle a `histpair` object (defined [here](https://github.com/jkguiang/AutoDQM/blob/release-v2.1.0/autodqm/histpair.py)). Put simply, each `histpair` object contains all of the information passed from the user's input (i.e. the name of the data and reference runs, the series and samples of those runs, etc.). Any other key word arguments should be specified or otherwise passed through `**kwargs`.
+
+#### Plugin Results Object
+```python
+from autodqm.plugin_results import PluginResults
+
+def new_algo( ..., **kwargs ):
+
+    """
+        New algorithm contents
+    """
+
+    return PluginResults(
+        c,
+        show=is_outlier,
+        info=info,
+        artifacts=artifacts
+```
+In order for AutoDQM to understand your algorithm's output (i.e. drawn histograms, text files, etc.), you must pass them in a `PluginResults` object (defined [here](https://github.com/jkguiang/AutoDQM/blob/release-v2.1.0/autodqm/plugin_results.py)).
+
+When your algorithm has been properly formatted, you can make a pull request to AutoDQM's [development](https://github.com/jkguiang/AutoDQM/tree/develop-lxplus) branch, making sure to place it in the [plugins](https://github.com/jkguiang/AutoDQM/tree/develop-lxplus/plugins) directory.
