@@ -5,9 +5,7 @@ You'll need a CERN User/Host certificate authorized with the CMS VO. CMS VO auth
 Install docker according to https://docs.docker.com/install/ and docker-compose through pip because CC7 has an old versions in it's repositories.
 Enable+start the docker service, and be sure to add your user to the docker group.
 ```sh
-sudo yum-config-manager \
-    --add-repo \
-    https://download.docker.com/linux/centos/docker-ce.repo
+sudo yum-config-manager --add-repo https://download.docker.com/linux/centos/docker-ce.repo
 sudo yum install docker-ce -y
 sudo yum install python-pip -y
 sudo pip install docker-compose
