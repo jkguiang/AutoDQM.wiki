@@ -1,4 +1,4 @@
-This shows how to set up AutoDQM to be served from your local machine or a machine on CERN OpenStack. This was written based on a fresh CC7 VM on CERN OpenStack. 
+This shows how to set up AutoDQM to be served from your local machine or a machine on [CERN OpenStack](https://openstack.cern.ch/project/instances/). This was written based on a fresh CC7 VM on CERN OpenStack. 
 
 You'll need a CERN User/Host certificate authorized with the CMS VO. CMS VO authorization can take ~8 hours so bear that in mind. Certificates can be aquired either from https://cern.ch/ca or, on a CC7 machine, by using auto-enrollment https://ca.cern.ch/ca/Help/?kbid=024000.
 
