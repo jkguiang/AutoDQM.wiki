@@ -1,4 +1,4 @@
-First, navigate to CERN [OpenStack](https://openstack.cern.ch/project/instances/). After signing in using your CERN credentials, you should see the page below after selecting "Instances" in the left-hand nav menu. Then, click "Launch Instance"
+First, navigate to CERN [OpenStack](https://openstack.cern.ch/project/instances/). After signing in using your CERN credentials, you should see the page below after selecting "Instances" in the left-hand nav menu under "Compute". Then, click "Launch Instance"
 
 [[images/making-vm/step1.png]]
 
