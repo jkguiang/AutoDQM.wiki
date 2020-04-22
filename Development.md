@@ -1,5 +1,5 @@
 ## Run the server/frontend
-[https://github.com/jkguiang/AutoDQM/wiki/Running-the-Web-GUI](https://github.com/jkguiang/AutoDQM/wiki/Running-the-Web-GUI)
+We have written instructions on how to set up a development version of AutoDQM [here](https://github.com/jkguiang/AutoDQM/wiki/Running-the-Web-GUI). Unless you have local DQM files on hand, we recommend using a CERN OpenStack VM. Instructions for setting one up can be found [here](https://github.com/jkguiang/AutoDQM/wiki/Creating-a-CERN-OpenStack-VM).
 
 ## Environment Variables
 - `ADQM_CONFIG` location of the configuration file to use
