@@ -29,5 +29,5 @@ With that, you are ready to launch your instance
 After it has finished setting up (it will take a bit), ssh into lxplus. From there, you can ssh into your brand-new virtual machine!
 
 ```bash
-ssh {vm_name}@lxplus.cern.ch
+ssh [name].cern.ch
 ```
