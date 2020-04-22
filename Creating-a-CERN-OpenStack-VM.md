@@ -1,16 +1,14 @@
-First, navigate to CERN [OpenStack](https://openstack.cern.ch/project/instances/). After signing in using your CERN credentials, you should see the following page.
+First, navigate to CERN [OpenStack](https://openstack.cern.ch/project/instances/). After signing in using your CERN credentials, you should see the page below. Then, click "Launch Instance"
 
 [[images/making-vm/step1.png]]
 
-Next, click on "Launch Instance"
+Now we will begin to configure your VM. First, you need to give it a name
 
 [[images/making-vm/step2.png]]
 
-Now we will begin to configure your VM. First, you need to give it a name
+Now, you will need to specify the OS you would like it to run. For AutoDQM, we use CC7
 
 [[images/making-vm/step3.png]]
-
-Now, you will need to specify the OS you would like it to run. For AutoDQM, we use CC7
 
 [[images/making-vm/step4.png]]
 
